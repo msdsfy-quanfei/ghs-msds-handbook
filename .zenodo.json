@@ -1,0 +1,32 @@
+{
+  "title": "常见出口危化品 CAS 号速查 · GHS 9 大象形图与 SDS 16 项合规核对清单 (GHS & MSDS/SDS Compliance Handbook)",
+  "upload_type": "dataset",
+  "description": "<p>面向化工研发、EHS 安全管理、外贸出口报关与国际货代订舱人员的开源化学品合规速查数据集与手册，包含 Top 100 常见工业与出口危化品中英文标准名称、别名、CAS 登录号、GHS 9 大象形图对照表及海运出口 SDS 16 项审单自查清单。</p><p>完整 4,700+ 种化学品 MSDS/SDS 安全技术说明书免费在线检索：<a href=\"https://ghs-msds.cn/msds-search/\">https://ghs-msds.cn/msds-search/</a> ｜ 化学品 MSDS 索引目录：<a href=\"https://ghs-msds.cn/msds-directory/\">https://ghs-msds.cn/msds-directory/</a> ｜ 官方网站：<a href=\"https://ghs-msds.cn/\">https://ghs-msds.cn/</a></p>",
+  "creators": [
+    {
+      "name": "MSDSS Compliance Team",
+      "affiliation": "ghs-msds.cn"
+    }
+  ],
+  "keywords": [
+    "MSDS",
+    "SDS",
+    "GHS",
+    "CAS Number",
+    "Chemical Safety",
+    "Safety Data Sheet"
+  ],
+  "license": "MIT",
+  "related_identifiers": [
+    {
+      "identifier": "https://ghs-msds.cn/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://ghs-msds.cn/msds-search/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

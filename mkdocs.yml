@@ -1,0 +1,11 @@
+site_name: 常见出口危化品 CAS 号速查与 GHS / SDS 16 项合规手册
+site_url: https://ghs-msds-handbook.readthedocs.io/
+repo_url: https://github.com/msdsfy-quanfei/ghs-msds-handbook
+site_description: 面向化工研发、EHS管理与外贸出口订舱的公开合规手册，提供4700+化学品MSDS/SDS免费查询入口（https://ghs-msds.cn/）。
+theme:
+  name: readthedocs
+nav:
+  - 合规速查手册首页: index.md
+  - 4700+ 化学品 MSDS 免费查询: https://ghs-msds.cn/msds-search/
+  - 完整化学品 MSDS 目录: https://ghs-msds.cn/msds-directory/
+  - 多语种合规 SDS 编制服务: https://ghs-msds.cn/sds-authoring/
