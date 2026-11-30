@@ -1,5 +1,7 @@
 # 常见出口危化品 CAS 号速查 · GHS 9 大象形图与 SDS 16 项合规核对清单
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24669988.svg)](https://doi.org/10.5281/zenodo.24669988) [![Documentation Status](https://readthedocs.org/projects/ghs-msds-handbook/badge/?version=latest)](https://ghs-msds-handbook.readthedocs.io/zh-cn/latest/)
+
 > **GHS & MSDS/SDS Compliance Quick Reference Handbook** — 面向化工研发、EHS 安全管理、外贸出口报关与国际货代订舱人员的开源合规速查手册。
 
 - 🖥️ **在线交互式速查工具页（GitHub Pages）**：[https://msdsfy-quanfei.github.io/ghs-msds-handbook/](https://msdsfy-quanfei.github.io/ghs-msds-handbook/)
